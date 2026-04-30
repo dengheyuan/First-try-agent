@@ -1,0 +1,166 @@
+{
+  "subject": "初中数学",
+  "version": "1.0",
+  "knowledge_points": {
+    "KP001": {
+      "id": "KP001",
+      "name": "有理数",
+      "level": 1,
+      "description": "正数、负数、零的概念及运算",
+      "prerequisites": [],
+      "next_points": ["KP002", "KP003"],
+      "difficulty": 1,
+      "tags": ["基础", "数与代数"]
+    },
+    "KP002": {
+      "id": "KP002",
+      "name": "整式",
+      "level": 2,
+      "description": "单项式、多项式的概念及运算",
+      "prerequisites": ["KP001"],
+      "next_points": ["KP004", "KP005"],
+      "difficulty": 2,
+      "tags": ["代数", "基础"]
+    },
+    "KP003": {
+      "id": "KP003",
+      "name": "一元一次方程",
+      "level": 2,
+      "description": "一元一次方程的解法及应用",
+      "prerequisites": ["KP001"],
+      "next_points": ["KP006"],
+      "difficulty": 2,
+      "tags": ["方程", "应用"]
+    },
+    "KP004": {
+      "id": "KP004",
+      "name": "因式分解",
+      "level": 3,
+      "description": "提取公因式、公式法分解因式",
+      "prerequisites": ["KP002"],
+      "next_points": ["KP007", "KP008"],
+      "difficulty": 3,
+      "tags": ["代数", "重点"]
+    },
+    "KP005": {
+      "id": "KP005",
+      "name": "分式",
+      "level": 3,
+      "description": "分式的概念、运算及应用",
+      "prerequisites": ["KP002"],
+      "next_points": ["KP009"],
+      "difficulty": 3,
+      "tags": ["代数", "运算"]
+    },
+    "KP006": {
+      "id": "KP006",
+      "name": "二元一次方程组",
+      "level": 3,
+      "description": "二元一次方程组的解法及应用",
+      "prerequisites": ["KP003"],
+      "next_points": ["KP010"],
+      "difficulty": 3,
+      "tags": ["方程", "应用"]
+    },
+    "KP007": {
+      "id": "KP007",
+      "name": "一元二次方程",
+      "level": 4,
+      "description": "一元二次方程的解法（公式法、因式分解法、配方法）",
+      "prerequisites": ["KP004"],
+      "next_points": ["KP011", "KP012"],
+      "difficulty": 4,
+      "tags": ["方程", "重点", "难点"]
+    },
+    "KP008": {
+      "id": "KP008",
+      "name": "二次根式",
+      "level": 4,
+      "description": "二次根式的概念、性质及运算",
+      "prerequisites": ["KP004"],
+      "next_points": ["KP007"],
+      "difficulty": 4,
+      "tags": ["代数", "运算"]
+    },
+    "KP009": {
+      "id": "KP009",
+      "name": "分式方程",
+      "level": 4,
+      "description": "分式方程的解法及应用",
+      "prerequisites": ["KP005"],
+      "next_points": [],
+      "difficulty": 4,
+      "tags": ["方程", "应用"]
+    },
+    "KP010": {
+      "id": "KP010",
+      "name": "不等式与不等式组",
+      "level": 4,
+      "description": "一元一次不等式及不等式组的解法",
+      "prerequisites": ["KP006"],
+      "next_points": [],
+      "difficulty": 3,
+      "tags": ["不等式", "应用"]
+    },
+    "KP011": {
+      "id": "KP011",
+      "name": "二次函数",
+      "level": 5,
+      "description": "二次函数的图像与性质",
+      "prerequisites": ["KP007"],
+      "next_points": ["KP013"],
+      "difficulty": 5,
+      "tags": ["函数", "重点", "难点"]
+    },
+    "KP012": {
+      "id": "KP012",
+      "name": "一元二次方程根的判别式",
+      "level": 5,
+      "description": "利用判别式判断根的情况",
+      "prerequisites": ["KP007"],
+      "next_points": [],
+      "difficulty": 4,
+      "tags": ["方程", "重点"]
+    },
+    "KP013": {
+      "id": "KP013",
+      "name": "二次函数与一元二次方程的关系",
+      "level": 6,
+      "description": "二次函数图像与x轴交点和方程根的关系",
+      "prerequisites": ["KP011", "KP012"],
+      "next_points": [],
+      "difficulty": 5,
+      "tags": ["函数", "方程", "综合"]
+    }
+  },
+  "common_errors": {
+    "ERR001": {
+      "id": "ERR001",
+      "name": "符号错误",
+      "description": "正负号处理不当",
+      "related_kp": ["KP001", "KP002", "KP003"],
+      "symptoms": ["计算结果符号相反", "移项未变号"]
+    },
+    "ERR002": {
+      "id": "ERR002",
+      "name": "公式记忆错误",
+      "description": "数学公式记忆不准确",
+      "related_kp": ["KP007", "KP008", "KP011"],
+      "symptoms": ["求根公式记错", "完全平方公式混淆"]
+    },
+    "ERR003": {
+      "id": "ERR003",
+      "name": "因式分解不熟练",
+      "description": "无法正确分解因式",
+      "related_kp": ["KP004"],
+      "symptoms": ["提取公因式遗漏", "公式选择错误"]
+    },
+    "ERR004": {
+      "id": "ERR004",
+      "name": "概念理解不清",
+      "description": "数学概念理解有偏差",
+      "related_kp": ["KP001", "KP002", "KP011"],
+      "symptoms": ["定义域考虑不全", "概念混淆"]
+    }
+  }
+}
